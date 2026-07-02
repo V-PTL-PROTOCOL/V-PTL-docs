@@ -1,13 +1,13 @@
-# Vatix Documentation
-Official documentation for the Vatix prediction market protocol
+# V-PTL Documentation
+Official documentation for the V-PTL prediction market protocol
 
-## About Vatix
+## About V-PTL
 
 **A fully open-source prediction market protocol on Stellar**
 
-Vatix is a decentralized prediction market platform built on the Stellar blockchain, designed to be a transparent, community-driven alternative to centralized prediction markets. Built with Soroban smart contracts, Vatix enables users to create markets, trade outcome shares, and participate in decentralized forecasting.
+V-PTL is a decentralized prediction market platform built on the Stellar blockchain, designed to be a transparent, community-driven alternative to centralized prediction markets. Built with Soroban smart contracts, V-PTL enables users to create markets, trade outcome shares, and participate in decentralized forecasting.
 
-## Why Vatix?
+## Why V-PTL?
 
 - **Fully Open Source**: Every component is open for community contribution and scrutiny
 - **Built on Stellar**: Lightning-fast transactions with minimal fees
@@ -32,12 +32,12 @@ Create a prediction market platform that rivals Polymarket in functionality whil
 
 ## Repository Structure
 
-This is the documentation repository. Other Vatix repositories:
-- `vatix-contracts` - Soroban smart contracts (coming soon)
-- `vatix-backend` - API, indexer, oracle (coming soon)
-- `vatix-oracle` - Oracle system (coming soon)
-- `vatix-frontend` - Web UI (coming soon)
-- `vatix-sdk` - Developer SDK (coming soon)
+This is the documentation repository. Other V-PTL repositories:
+- `V-PTL-contracts` - Soroban smart contracts (coming soon)
+- `V-PTL-backend` - API, indexer, oracle (coming soon)
+- `V-PTL-oracle` - Oracle system (coming soon)
+- `V-PTL-frontend` - Web UI (coming soon)
+- `V-PTL-sdk` - Developer SDK (coming soon)
 
 ## Getting Started
 
@@ -82,4 +82,4 @@ MIT License - see [LICENSE](LICENSE) for details
 - **Discord**: Coming soon
 - **Telegram**: Coming soon
 - **Twitter/X**: Coming soon
-- **Email**: vatixprotocol@gmail.com
+- **Email**: V-PTLprotocol@gmail.com
